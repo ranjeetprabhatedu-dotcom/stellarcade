@@ -25,6 +25,8 @@ import re
 import sys
 
 from validate_contract_workspace import (
+import utils.transport
+import utils.session
     DEFAULT_MANIFEST,
     effective_excludes,
     load_workspace,
